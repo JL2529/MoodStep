@@ -23,24 +23,24 @@ void loop() {
   }
 
   else if (sensor1 > threshold1) {
-    CircuitPlayground.playTone(261, 60); // C4
+    CircuitPlayground.playTone(261, 60);
     delay(70);
-    CircuitPlayground.playTone(196, 60); // G3
+    CircuitPlayground.playTone(196, 60);
     delay(70);
-    CircuitPlayground.playTone(155, 70); // Eb3
+    CircuitPlayground.playTone(155, 70);
     delay(80);
-    CircuitPlayground.playTone(130, 100); // C3
+    CircuitPlayground.playTone(130, 100);
     delay(120);
   }
 
   else if (sensor2 > threshold2) {
-    CircuitPlayground.playTone(261, 60); // C4
+    CircuitPlayground.playTone(261, 60);
     delay(70);
-    CircuitPlayground.playTone(329, 60); // E4
+    CircuitPlayground.playTone(329, 60);
     delay(70);
-    CircuitPlayground.playTone(392, 70); // G4
+    CircuitPlayground.playTone(392, 70);
     delay(80);
-    CircuitPlayground.playTone(523, 100); // C5
+    CircuitPlayground.playTone(523, 100);
     delay(120);
   }
 
